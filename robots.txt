@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carnet-maison-energie.github.io/regard-monte-escalier-3601/sitemap.xml

@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;background:#ffffff;color:#1d2a36;font:17px/1.7 Georgia, "Times New Roman", serif}
+a{color:#1f5fa3}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+.site-header{border-bottom:3px solid #1f5fa3;padding:28px 0 14px;background:#eef3f8}
+.brand{font-size:2rem;font-weight:700;text-decoration:none;color:#1d2a36}
+.tagline{margin:4px 0 10px;color:#5f6b76;font-style:italic}
+.main-nav a{margin-right:18px;text-transform:uppercase;font-size:.8rem;letter-spacing:.08em;text-decoration:none}
+.layout{display:flex;gap:40px;padding-top:30px}
+.content{flex:1 1 auto;min-width:0}
+.sidebar{flex:0 0 260px}
+.widget{background:#eef3f8;padding:16px 18px;border-left:3px solid #1f5fa3}
+.widget h3{margin-top:0;font-size:1rem}
+.page-title{font-size:1.1rem;text-transform:uppercase;letter-spacing:.1em;color:#5f6b76}
+.entry{margin-bottom:38px}
+.entry-title{line-height:1.25;margin:0 0 6px}
+.entry-title a{text-decoration:none;color:#1d2a36}
+.entry-meta{color:#5f6b76;font-size:.85rem;margin-bottom:10px}
+.entry-content img{max-width:100%;height:auto}
+.related{border-top:1px solid #d5dee8;margin-top:30px;padding-top:10px}
+.site-footer{margin-top:50px;padding:24px 0;border-top:1px solid #d5dee8;color:#5f6b76;font-size:.85rem}
+@media (max-width:760px){.layout{display:block}.sidebar{margin-top:30px}}
